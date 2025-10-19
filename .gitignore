@@ -1,0 +1,100 @@
+# ───────────────────────────────
+# 🧱 Core Node Stuff
+# ───────────────────────────────
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ───────────────────────────────
+# ⚙️ Build / Dist Artifacts
+# ───────────────────────────────
+dist/
+build/
+lib/
+coverage/
+.temp/
+.tmp/
+.cache/
+
+# TypeScript specific
+*.tsbuildinfo
+
+# ───────────────────────────────
+# 🧰 CLI Specific
+# ───────────────────────────────
+# Local test binaries created by `npm link`
+*.local
+*.cli
+*.bin
+bin/
+!bin/*.js   # keep actual JS executables
+
+# Debug / logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ───────────────────────────────
+# 🧪 Testing & Reports
+# ───────────────────────────────
+coverage/
+.nyc_output/
+__tests__/
+*.spec.js
+*.test.js
+
+# Jest
+jest-cache/
+jest-html-reporters-*
+
+# ───────────────────────────────
+# 🧠 Env & Secrets
+# ───────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ───────────────────────────────
+# 🧹 System & IDE Files
+# ───────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ───────────────────────────────
+# 🧩 CLI Tool Extras
+# ───────────────────────────────
+# Ignore generated completions, temp configs, etc.
+.completions/
+cli.log
+.cli-test/
+logs/
+scratch/
+examples/temp/
+
+# ───────────────────────────────
+# 🧱 OS + Package Manager Junk
+# ───────────────────────────────
+*.tgz
+*.bak
+*.tmp
+*.log
+*.lock
+
+# Ignore global installs (if testing npm link)
+.npm/
+.pnpm-store/
+
+# ───────────────────────────────
+# 🔒 Security
+# ───────────────────────────────
+# Prevent committing credentials or tokens
+*.pem
+*.key
+*.crt
+*.p12
+
